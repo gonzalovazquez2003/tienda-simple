@@ -4,10 +4,10 @@ Catálogo de productos de una tienda online ficticia. Trabajo Práctico Nro 2 (I
 
 ## Enlaces
 
-- **Frontend publicado:** COMPLETAR (por ejemplo https://mi-tienda.netlify.app)
-- **Endpoint del backend:** COMPLETAR (por ejemplo https://mi-api.onrender.com/api/productos)
-- **Repositorio de GitHub:** COMPLETAR (por ejemplo https://github.com/usuario/tienda-simple)
-- **Tablero Kanban:** COMPLETAR (enlace público a GitHub Projects o Trello)
+- **Frontend publicado:** https://tienda-simple-gonzalo.netlify.app
+- **Endpoint del backend:** https://tienda-simple-api.onrender.com/api/productos
+- **Repositorio de GitHub:** https://github.com/gonzalovazquez2003/tienda-simple
+- **Tablero Kanban:** https://github.com/users/gonzalovazquez2003/projects/1
 
 > El backend está en el plan gratuito de Render: si estuvo 15 minutos sin recibir solicitudes, la primera
 > puede tardar cerca de un minuto en responder.
